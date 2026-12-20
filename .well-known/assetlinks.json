@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.gonghakld1web.lightningsafety",
+    "sha256_cert_fingerprints": ["D3:B6:8C:A0:32:F0:D8:1E:5A:6F:E4:76:74:03:BF:0D:B2:15:EC:32:44:97:1E:E9:ED:B4:1F:91:6A:47:2D:F6"]
+  }
+}]
